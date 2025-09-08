@@ -1,5 +1,6 @@
-"use client"; // Needed because we use motion and client-side interactions
+"use client";
 
+import image from "../../public/photo.jpeg";
 import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
 import {
@@ -133,7 +134,7 @@ export default function HomePage() {
             >
               <div className="relative z-10">
                 <ImageWithFallback
-                  src="https://images.unsplash.com/photo-1707779491435-000c45820db2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmaW5hbmNpYWwlMjBwbGFubmluZyUyMGNhbGN1bGF0b3J8ZW58MXx8fHwxNzU3MjEwMTc3fDA&ixlib=rb-4.1.0&q=80&w=1080"
+                  src={image}
                   alt="Financial planning and salary calculation"
                   className="rounded-2xl shadow-2xl w-full h-auto"
                 />

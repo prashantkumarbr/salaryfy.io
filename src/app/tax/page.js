@@ -200,8 +200,8 @@ export default function TaxInformationPage() {
             </span>
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Understanding income tax doesn't have to be complicated. Learn about
-            tax slabs, deductions, and strategies to optimize your tax
+            Understanding income tax doesn&apos;t have to be complicated. Learn
+            about tax slabs, deductions, and strategies to optimize your tax
             liability.
           </p>
         </motion.div>
@@ -435,9 +435,9 @@ export default function TaxInformationPage() {
                 Need Personalized Tax Advice?
               </h3>
               <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
-                Every individual's tax situation is unique. Consider consulting
-                with a qualified tax professional for personalized strategies
-                and compliance guidance.
+                Every individual&apos;s tax situation is unique. Consider
+                consulting with a qualified tax professional for personalized
+                strategies and compliance guidance.
               </p>
               <Button
                 variant="secondary"

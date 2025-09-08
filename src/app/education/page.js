@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion"; // ✅ correct import for framer-motion
+import { motion } from "framer-motion";
 import {
   BookOpen,
   TrendingUp,
@@ -87,8 +87,7 @@ export default function FinancialEducationPage() {
       difficulty: "Beginner",
       rating: 4.8,
       author: "Financial Expert Team",
-      image:
-        "https://images.unsplash.com/photo-1612198273689-b437f53152ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+      image: "/photo1.jpeg",
     },
     {
       title: "Tax Saving Strategies for Young Professionals",
@@ -99,8 +98,7 @@ export default function FinancialEducationPage() {
       difficulty: "Intermediate",
       rating: 4.9,
       author: "CA Amit Sharma",
-      image:
-        "https://images.unsplash.com/photo-1707779491435-000c45820db2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+      image: "/photo.jpeg",
     },
     {
       title: "Building Your First Investment Portfolio",
@@ -111,8 +109,7 @@ export default function FinancialEducationPage() {
       difficulty: "Intermediate",
       rating: 4.7,
       author: "Investment Advisor",
-      image:
-        "https://images.unsplash.com/photo-1709715357520-5e1047a2b691?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+      image: "/photo2.jpeg",
     },
   ];
 
@@ -154,7 +151,7 @@ export default function FinancialEducationPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-green-50 dark:from-blue-950 dark:via-slate-900 dark:to-green-950">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        {/* ✅ Header */}
+        {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -176,7 +173,7 @@ export default function FinancialEducationPage() {
           </p>
         </motion.div>
 
-        {/* ✅ Quick Tips */}
+        {/* Quick Tips */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -210,7 +207,7 @@ export default function FinancialEducationPage() {
           </Card>
         </motion.div>
 
-        {/* ✅ Categories */}
+        {/* Categories */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -278,7 +275,7 @@ export default function FinancialEducationPage() {
           </div>
         </motion.div>
 
-        {/* ✅ Featured Articles */}
+        {/* Featured Articles */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -305,6 +302,7 @@ export default function FinancialEducationPage() {
                     <ImageWithFallback
                       src={a.image}
                       alt={a.title}
+                      fill
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                     <div className="absolute top-4 left-4">
@@ -346,7 +344,7 @@ export default function FinancialEducationPage() {
           </div>
         </motion.div>
 
-        {/* ✅ Newsletter */}
+        {/* Newsletter */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -379,7 +377,7 @@ export default function FinancialEducationPage() {
           </Card>
         </motion.div>
 
-        {/* ✅ Call to Action */}
+        {/* Call to Action */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

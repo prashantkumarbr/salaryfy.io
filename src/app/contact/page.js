@@ -148,8 +148,8 @@ export default function ContactPage() {
             </span>
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Have questions about your salary, taxes, or our platform? We're here
-            to help! Learn more about our mission and get in touch with our
+            Have questions about your salary, taxes, or our platform? We&apos;re
+            here to help! Learn more about our mission and get in touch with our
             team.
           </p>
         </motion.div>
@@ -169,8 +169,8 @@ export default function ContactPage() {
                   Send us a Message
                 </CardTitle>
                 <CardDescription>
-                  Fill out the form below and we'll get back to you as soon as
-                  possible
+                  Fill out the form below and we&apos;ll get back to you as soon
+                  as possible
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -301,8 +301,9 @@ export default function ContactPage() {
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-4">About Salaryfy.io</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              We're on a mission to democratize financial literacy and empower
-              every individual to make informed decisions about their money.
+              We&apos;re on a mission to democratize financial literacy and
+              empower every individual to make informed decisions about their
+              money.
             </p>
           </div>
 
